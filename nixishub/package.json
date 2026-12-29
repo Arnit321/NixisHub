@@ -1,0 +1,13 @@
+{
+  "name": "nixis-hub",
+  "version": "1.0.0",
+  "description": "Nixis Hub website directory",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "ws": "^8.18.0"
+  }
+}
