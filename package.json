@@ -1,4 +1,3 @@
-
 {
   "name": "nixis-hub",
   "version": "1.0.0",
@@ -8,6 +7,7 @@
     "start": "node server.js"
   },
   "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
     "ws": "^8.18.0"
   }
 }

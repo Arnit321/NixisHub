@@ -1,7 +1,12 @@
-const socket = new WebSocket(
-  `ws://${location.hostname}:8080`
-);
+const isLocal =
+  location.hostname === "localhost" ||
+  location.hostname === "127.0.0.1";
 
+const socketUrl = isLocal
+  ? `ws://${location.host}`
+  : `wss://${location.host}/api/ws`;
+
+const socket = new WebSocket(socketUrl);
 let currentUser = null;
 let websites = [];
 
